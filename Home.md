@@ -1,1 +1,1 @@
-Welcome to the FreshGUI wiki!
+# Welcome to the FreshGUI wiki!
