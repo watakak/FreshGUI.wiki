@@ -4,7 +4,7 @@ This wiki, is complete Guide/Documentation for FreshGUI.
 
 Includes:
 - Basics
-  - [Setting up](https://github.com/watakak/FreshGUI/wiki/Setting-up)
+  - [Installation](https://github.com/watakak/FreshGUI/wiki/Basics#installation)
 
 - Other
-  - [ChatGPT Setup](https://github.com/watakak/FreshGUI/wiki/ChatGPT-Setup)
+  - [ChatGPT Setup](https://github.com/watakak/FreshGUI/wiki/Other#chatgpt-setup)
