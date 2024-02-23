@@ -44,3 +44,5 @@ window.run() #runs a window
 * **theme:** Select preset theme for the whole project. Avaiable: "**Light**" _(default)_, "**Dark**"
 * **debug:** Debugging/logs system, useful for errors in code. _**True**_ for Enable, _**False**_ for Disable.
 * **language:** Language system, mostly used for Debugging system. Avaiable: "**English**" _(default)_
+
+![image](https://github.com/watakak/FreshGUI/assets/155397402/7fc8d0a2-2412-4ee8-892a-f8f1cb2a1f2d)
