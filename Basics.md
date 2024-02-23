@@ -25,4 +25,4 @@ window.create(name='Example', icon='600x500', resizable=False)
 
 * **name:** Name of the Window.
 * **icon:** Requires path to _.ico_, or to doesn't display icon, set to **_None_**.
-* **resizable:** Allows to change the size of the Window manually. **_True_ ** = allowed, **_False_ ** = isn't allowed.
+* **resizable:** Allows to change the size of the Window manually. **_True_** = allowed, **_False_** = isn't allowed.
