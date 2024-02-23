@@ -10,3 +10,5 @@ window.create() #creating a blank window
 
 window.run() #runs window
 ```
+
+It's highly recommended to set freshgui import as window, or fgui. There is no reason for that, but visually its better to use.
