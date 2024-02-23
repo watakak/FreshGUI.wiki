@@ -41,6 +41,6 @@ window.run() #runs a window
 ```
 
 **settings()** contains 3 Parameters, _**theme**_, _**debug**_ and _**language**_.
-* **theme:** Select preset theme for the whole project. Avaiable: "**Light**" (default), "**Dark**"
+* **theme:** Select preset theme for the whole project. Avaiable: "**Light**" _(default)_, "**Dark**"
 * **debug:** Debugging/logs system, useful for errors in code. _**True**_ for Enable, _**False**_ for Disable.
-* **language:** Language system, mostly used for Debugging system. Avaiable: "**English**" (default)
+* **language:** Language system, mostly used for Debugging system. Avaiable: "**English**" _(default)_
