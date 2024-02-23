@@ -22,7 +22,6 @@ It's highly recommended to set **import freshgui** as **window**, or **fgui**. T
 ```python
 window.create(name='Example', icon='600x500', resizable=False)
 ```
-usage:
 * **name:** Name of the Window.
 * **icon:** Requires path to .ico, or to doesn't display icon, set to _None_.
 * **resizable:** Allows to change the size of the Window manually. _True_ = allowed, _False_ = isn't allowed.
