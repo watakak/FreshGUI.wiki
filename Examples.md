@@ -13,6 +13,7 @@ window.run() #running a window
 ```
 
 "default" Title Bar, is meaning that it going to use your default OS Title Bar!
+
 For example, the screenshot OS was Windows 10.
 
 ![image](https://github.com/watakak/FreshGUI/assets/155397402/fa3eb939-be3a-4ec3-b2c7-54f0e4174f80)
