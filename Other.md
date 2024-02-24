@@ -1,1 +1,1 @@
-## Other
+## ChatGPT Support
