@@ -80,7 +80,7 @@ window.button(text='Login via email',
 window.run()
 ```
 
---- OR ---
+OR
 
 ```python
 from freshgui import *
