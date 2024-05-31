@@ -1,3 +1,79 @@
 ```python
-python
+import freshgui as window
+
+window.settings(theme='default')
+
+window.create(name='Iphone 15',
+              size='393x750',
+              resizable=True)
+
+window.text(text='Новая учетная запись',
+            position='top',
+            font='SF Pro Text Bold',
+            down=80,
+            size=24,
+            left=40)
+
+window.text(text='. . . . . . . . . . . . . . . . . . . . ИЛИ . . . . . . . . . . . . . . . . . . . .',
+            position='top',
+            down=256,
+            font='SF Pro Text')
+
+window.imageButton(position='top',
+                   down=12,
+                   image='assets/logos/PST.jpg',
+                   size=16)
+
+window.button(text='Продолжить с apple',
+              font='SF Pro Text Regular',
+              fontSize=19, position='top',
+              down=126,
+              cornerRadius=13,
+              width=360,
+              height=50,
+              image='assets/logos/apple.png')
+
+window.button(text='',
+              font='SF Pro Text Regular',
+              fontSize=19,
+              position='top',
+              down=184,
+              left=122,
+              cornerRadius=13,
+              width=116,
+              height=50,
+              image='assets/logos/telegram.png', )
+
+window.button(text=None,
+              font='SF Pro Text Regular',
+              fontSize=19,
+              position='top',
+              down=184,
+              cornerRadius=13,
+              width=116,
+              height=50,
+              image='assets/logos/google.png',
+              imageSize=15)
+
+window.button(text=None,
+              font='SF Pro Text Regular',
+              fontSize=19,
+              position='top',
+              down=184,
+              right=122,
+              cornerRadius=13,
+              width=116,
+              height=50,
+              image='assets/logos/whatsapp.png')
+
+window.button(text='Продолжить с электронной почтой',
+              font='SF Pro Text Regular',
+              fontSize=15,
+              position='top',
+              down=280,
+              cornerRadius=13,
+              width=360,
+              height=50)
+
+window.run()
 ```
